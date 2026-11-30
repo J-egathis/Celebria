@@ -49,11 +49,15 @@
       <path d="M-40,78 C220,44 460,108 720,72 C980,36 1120,96 1320,66 L1320,140 L-40,140 Z" fill="url(#waveA)" />
     </g>
 
-    <g class="twinkle" transform="translate(120, 36)">
-      <path d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z" fill="#FFF7CD" />
+    <g transform="translate(120, 36)">
+      <g class="twinkle">
+        <path d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z" fill="#FFF7CD" />
+      </g>
     </g>
-    <g class="twinkle" transform="translate(1080, 38)">
-      <path d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z" fill="#F57799" />
+    <g transform="translate(1080, 38)">
+      <g class="twinkle">
+        <path d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z" fill="#F57799" />
+      </g>
     </g>
 
     <text x="600" y="54" text-anchor="middle" font-family="'Georgia', serif" font-size="18" font-weight="700" letter-spacing="1.6" fill="#FFF7CD">CELEBRIA  •  TIMELESS MEMORIES. BEAUTIFUL MOMENTS.</text>

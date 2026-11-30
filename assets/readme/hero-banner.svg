@@ -75,23 +75,22 @@
     .twinkle-3 { animation: twinkle 3.8s ease-in-out infinite 2s; }
     .sweep { animation: sweepMove 7s ease-in-out infinite; }
     .wave-shift { animation: waveShift 9s ease-in-out infinite; }
-    .ring-spin { transform-origin: 965px 154px; animation: spinSlow 24s linear infinite; }
 
     @keyframes floatSlow {
       0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-9px); }
+      50% { transform: translateY(-8px); }
     }
     @keyframes floatAlt {
       0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(7px); }
+      50% { transform: translateY(6px); }
     }
     @keyframes pulseGlow {
       0%, 100% { opacity: 0.72; }
       50% { opacity: 1; }
     }
     @keyframes dotPulse {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.4; transform: scale(0.85); }
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
     }
     @keyframes twinkle {
       0%, 100% { opacity: 0.25; }
@@ -104,10 +103,6 @@
     @keyframes waveShift {
       0%, 100% { transform: translateX(0px); }
       50% { transform: translateX(-45px); }
-    }
-    @keyframes spinSlow {
-      from { transform: rotate(0deg); }
-      to { transform: rotate(360deg); }
     }
   </style>
 
@@ -139,26 +134,35 @@
       <path d="M-40,335 C220,305 440,358 680,326 C920,294 1090,348 1280,318 L1280,365 L-40,365 Z" fill="#F57799" opacity="0.14" />
     </g>
 
-    <!-- Twinkling Editorial Diamonds -->
-    <g class="twinkle-1" transform="translate(700, 62)">
-      <path d="M0,-9 L2.5,-2.5 L9,0 L2.5,2.5 L0,9 L-2.5,2.5 L-9,0 L-2.5,-2.5 Z" fill="#FFF7CD" />
+    <!-- Twinkling Editorial Diamonds (Properly Nested Position + Opacity) -->
+    <g transform="translate(700, 62)">
+      <g class="twinkle-1">
+        <path d="M0,-9 L2.5,-2.5 L9,0 L2.5,2.5 L0,9 L-2.5,2.5 L-9,0 L-2.5,-2.5 Z" fill="#FFF7CD" />
+      </g>
     </g>
-    <g class="twinkle-2" transform="translate(765, 275)">
-      <path d="M0,-7 L2,-2 L7,0 L2,2 L0,7 L-2,2 L-7,0 L-2,-2 Z" fill="#F57799" />
+    <g transform="translate(765, 295)">
+      <g class="twinkle-2">
+        <path d="M0,-7 L2,-2 L7,0 L2,2 L0,7 L-2,2 L-7,0 L-2,-2 Z" fill="#F57799" />
+      </g>
     </g>
-    <g class="twinkle-3" transform="translate(1135, 86)">
-      <path d="M0,-6 L1.8,-1.8 L6,0 L1.8,1.8 L0,6 L-1.8,1.8 L-6,0 L-1.8,-1.8 Z" fill="#FDC3A1" />
+    <g transform="translate(1135, 86)">
+      <g class="twinkle-3">
+        <path d="M0,-6 L1.8,-1.8 L6,0 L1.8,1.8 L0,6 L-1.8,1.8 L-6,0 L-1.8,-1.8 Z" fill="#FDC3A1" />
+      </g>
     </g>
-    <g class="twinkle-2" transform="translate(558, 92)">
-      <path d="M0,-5 L1.4,-1.4 L5,0 L1.4,1.4 L0,5 L-1.4,1.4 L-5,0 L-1.4,-1.4 Z" fill="#FB9B8F" />
+    <g transform="translate(558, 92)">
+      <g class="twinkle-2">
+        <path d="M0,-5 L1.4,-1.4 L5,0 L1.4,1.4 L0,5 L-1.4,1.4 L-5,0 L-1.4,-1.4 Z" fill="#FB9B8F" />
+      </g>
     </g>
 
     <!-- LEFT CONTENT COLUMN -->
     <!-- Eyebrow Pill -->
     <g transform="translate(64, 52)">
-      <rect x="0" y="0" width="388" height="32" rx="16" fill="#251A20" stroke="#F57799" stroke-opacity="0.48" stroke-width="1" />
-      <circle cx="20" cy="16" r="4.5" fill="#F57799" class="dot-pulse" />
-      <text x="36" y="20.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#FFF7CD">DIGITAL WEDDING INVITATION STUDIO</text>
+      <rect x="0" y="0" width="332" height="32" rx="16" fill="#251A20" stroke="#F57799" stroke-opacity="0.48" stroke-width="1" />
+      <circle cx="20" cy="16" r="7.5" fill="#F57799" fill-opacity="0.22" class="dot-pulse" />
+      <circle cx="20" cy="16" r="4" fill="#F57799" class="dot-pulse" />
+      <text x="36" y="20" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#FFF7CD">DIGITAL WEDDING INVITATION STUDIO</text>
     </g>
 
     <!-- Main Brand Wordmark -->
@@ -190,12 +194,13 @@
     </g>
 
     <!-- RIGHT FLOATING LIVE INVITATION PREVIEW MOCKUP -->
-    <!-- Rotating Orbital Ring Behind Card -->
-    <circle cx="965" cy="154" r="118" fill="none" stroke="#F57799" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="6 8" class="ring-spin" />
+    <!-- Rotating Orbital Ring Behind Card (Exact Center Rotation via SMIL) -->
+    <circle cx="965" cy="167" r="122" fill="none" stroke="#F57799" stroke-opacity="0.24" stroke-width="1.2" stroke-dasharray="6 8">
+      <animateTransform attributeName="transform" type="rotate" from="0 965 167" to="360 965 167" dur="24s" repeatCount="indefinite" />
+    </circle>
 
     <!-- Main Floating Invite Mockup Card -->
     <g class="float-slow">
-      <!-- Card Body -->
       <rect x="820" y="54" width="290" height="226" rx="20" fill="url(#cardGlass)" stroke="url(#borderGrad)" stroke-width="1.4" />
 
       <!-- Mockup Browser Top Bar -->
@@ -205,7 +210,6 @@
       <rect x="892" y="65" width="198" height="18" rx="9" fill="#130E11" stroke="#FDC3A1" stroke-opacity="0.2" />
       <text x="991" y="77.5" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#FDC3A1">/invite/aarav-weds-meera</text>
 
-      <!-- Divider -->
       <line x1="836" y1="94" x2="1094" y2="94" stroke="#FDC3A1" stroke-opacity="0.16" />
 
       <!-- Inner Invite Design -->
@@ -230,8 +234,9 @@
     <!-- Floating Live Published Pill -->
     <g class="float-alt">
       <rect x="752" y="242" width="160" height="38" rx="19" fill="#1B1419" stroke="#F57799" stroke-width="1.2" />
-      <circle cx="773" cy="261" r="5" fill="#F57799" class="dot-pulse" />
-      <text x="786" y="265" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#FFF7CD">Live Published ✓</text>
+      <circle cx="773" cy="261" r="8" fill="#F57799" fill-opacity="0.22" class="dot-pulse" />
+      <circle cx="773" cy="261" r="4.5" fill="#F57799" class="dot-pulse" />
+      <text x="787" y="265" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#FFF7CD">Live Published ✓</text>
     </g>
   </g>
 

@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build outputs
+dist/
+**/dist/
+build/
+
+# Environment & secrets
+.env
+*.env
+!.env.example
+**/.env
+!**/.env.example
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+
+# Scratch, runtime uploads & extracted user templates
+scratch/
+backend/uploads/
+frontend/public/uploads/
+frontend/public/invites/
+
+# Local test archives, videos & temporary debug scripts
+/*.zip
+/*.mp4
+/*.html
+/add_category.js
+/add_is_starred.js
+/add_website_url.js
+frontend/patch.cjs
+frontend/fix.cjs
+frontend/public/test.html
+backend/check_html.js
+backend/find_ids.js
+backend/fix.js
+backend/output.html
+backend/patch.js
+backend/patch_carousel.js
+backend/process_zip.js
+backend/replace.js
+backend/replace2.js
+backend/test.js
+backend/test_dom.js
+backend/test_sel.js

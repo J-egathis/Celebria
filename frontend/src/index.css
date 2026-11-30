@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dark: #161616;
+  --color-light: #FFF7CD;
+  --font-sans: "Inter", sans-serif;
+  
+  /* Brand Palette */
+  --color-brand-coral: #FB9B8F;
+  --color-brand-peach: #FDC3A1;
+  --color-brand-pink: #F57799;
+  --color-brand-cream: #FFF7CD;
+
+  --animate-marquee: marquee 25s linear infinite;
+
+  @keyframes marquee {
+    0% { transform: translateX(0%); }
+    100% { transform: translateX(-50%); }
+  }
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+  
+  .glass-panel {
+    background-color: rgb(255 255 255 / 0.1);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgb(255 255 255 / 0.2);
+  }
+}
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+  /* Hide scrollbar for Firefox, IE and Edge */
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+::-webkit-scrollbar {
+  display: none;
+}

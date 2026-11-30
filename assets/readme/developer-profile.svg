@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Developer Profile — Jegathis M (Full Stack Developer And Software Developer)">
+  <defs>
+    <linearGradient id="profBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#110E12" />
+      <stop offset="50%" stop-color="#1B1318" />
+      <stop offset="100%" stop-color="#141015" />
+    </linearGradient>
+
+    <linearGradient id="profShimmer" x1="0%" y1="0%" x2="200%" y2="0%">
+      <stop offset="0%" stop-color="#FFF7CD" />
+      <stop offset="30%" stop-color="#FDC3A1" />
+      <stop offset="55%" stop-color="#F57799" />
+      <stop offset="80%" stop-color="#FB9B8F" />
+      <stop offset="100%" stop-color="#FFF7CD" />
+      <animate attributeName="x1" values="-100%;100%" dur="5.5s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="100%;300%" dur="5.5s" repeatCount="indefinite" />
+    </linearGradient>
+
+    <linearGradient id="profBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F57799" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#FDC3A1" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#FFF7CD" stop-opacity="0.85" />
+    </linearGradient>
+
+    <linearGradient id="btnGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F57799" />
+      <stop offset="55%" stop-color="#FB9B8F" />
+      <stop offset="100%" stop-color="#FDC3A1" />
+    </linearGradient>
+
+    <radialGradient id="avatarGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F57799" stop-opacity="0.45" />
+      <stop offset="65%" stop-color="#FB9B8F" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#F57799" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="cornerGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FDC3A1" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#FDC3A1" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="profSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFF7CD" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FFF7CD" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#FFF7CD" stop-opacity="0" />
+    </linearGradient>
+
+    <clipPath id="profClip">
+      <rect x="2" y="2" width="1196" height="316" rx="24" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .orbit-cw { transform-origin: 174px 160px; animation: spinCW 18s linear infinite; }
+    .orbit-ccw { transform-origin: 174px 160px; animation: spinCCW 26s linear infinite; }
+    .avatar-float { animation: avFloat 4.6s ease-in-out infinite; }
+    .live-dot { animation: liveBlink 2s ease-in-out infinite; }
+    .cursor-blink { animation: cursorBlink 1.1s steps(2, start) infinite; }
+    .card-sweep { animation: sweepRun 7.5s ease-in-out infinite; }
+    .star-twinkle { animation: starPulse 3.4s ease-in-out infinite; }
+
+    @keyframes spinCW {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spinCCW {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes avFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+    @keyframes liveBlink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes cursorBlink {
+      to { opacity: 0; }
+    }
+    @keyframes sweepRun {
+      0% { transform: translateX(-380px); }
+      52%, 100% { transform: translateX(1320px); }
+    }
+    @keyframes starPulse {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 0.95; }
+    }
+  </style>
+
+  <g clip-path="url(#profClip)">
+    <!-- Background -->
+    <rect x="2" y="2" width="1196" height="316" rx="24" fill="url(#profBg)" />
+
+    <!-- Ambient Glows -->
+    <circle cx="174" cy="160" r="165" fill="url(#avatarGlow)" />
+    <circle cx="1050" cy="70" r="190" fill="url(#cornerGlow)" />
+
+    <!-- Animated Light Sweep -->
+    <g class="card-sweep">
+      <polygon points="0,0 200,0 90,320 -110,320" fill="url(#profSweep)" />
+    </g>
+
+    <!-- Decorative Corner Sparkles -->
+    <g class="star-twinkle" transform="translate(1134, 46)">
+      <path d="M0,-8 L2.2,-2.2 L8,0 L2.2,2.2 L0,8 L-2.2,2.2 L-8,0 L-2.2,-2.2 Z" fill="#FFF7CD" />
+    </g>
+    <g class="star-twinkle" transform="translate(1098, 274)">
+      <path d="M0,-6 L1.6,-1.6 L6,0 L1.6,1.6 L0,6 L-1.6,1.6 L-6,0 L-1.6,-1.6 Z" fill="#F57799" />
+    </g>
+
+    <!-- LEFT HOLOGRAPHIC MONOGRAM AVATAR -->
+    <g class="orbit-ccw">
+      <circle cx="174" cy="160" r="102" fill="none" stroke="#FDC3A1" stroke-opacity="0.28" stroke-width="1.4" stroke-dasharray="10 10" />
+      <circle cx="174" cy="58" r="4.5" fill="#FFF7CD" />
+      <circle cx="174" cy="262" r="4.5" fill="#F57799" />
+    </g>
+    <g class="orbit-cw">
+      <circle cx="174" cy="160" r="84" fill="none" stroke="url(#profBorder)" stroke-width="2" stroke-dasharray="28 12" />
+      <circle cx="258" cy="160" r="4" fill="#FB9B8F" />
+    </g>
+
+    <g class="avatar-float">
+      <circle cx="174" cy="160" r="68" fill="#1E151B" stroke="url(#profBorder)" stroke-width="2.2" />
+      <circle cx="174" cy="160" r="60" fill="none" stroke="#FFF7CD" stroke-opacity="0.16" stroke-width="1" />
+      <text x="174" y="177" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-size="48" font-weight="700" letter-spacing="2" fill="url(#profShimmer)">JM</text>
+    </g>
+
+    <!-- Verified / Active Pill under Avatar -->
+    <rect x="92" y="256" width="164" height="28" rx="14" fill="#231920" stroke="#F57799" stroke-opacity="0.5" />
+    <circle cx="110" cy="270" r="4.5" fill="#F57799" class="live-dot" />
+    <text x="122" y="274" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#FFF7CD">OPEN TO COLLAB</text>
+
+    <!-- VERTICAL EDITORIAL DIVIDER -->
+    <line x1="316" y1="42" x2="316" y2="278" stroke="#FDC3A1" stroke-opacity="0.18" stroke-width="1.2" />
+
+    <!-- RIGHT PROFILE INFORMATION COLUMN -->
+    <!-- Eyebrow Pill -->
+    <rect x="352" y="36" width="248" height="28" rx="14" fill="#261A21" stroke="#F57799" stroke-opacity="0.48" />
+    <text x="476" y="54" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="700" letter-spacing="2.2" fill="#FDC3A1">✦ AUTHOR &amp; DEVELOPER</text>
+
+    <!-- Developer Name -->
+    <text x="352" y="114" font-family="'Georgia', 'Times New Roman', serif" font-size="44" font-weight="700" letter-spacing="1.5" fill="url(#profShimmer)">Jegathis M</text>
+
+    <!-- Developer Role -->
+    <text x="354" y="146" font-family="'Segoe UI', -apple-system, sans-serif" font-size="17.5" font-weight="600" letter-spacing="0.4" fill="#FFF7CD">Full Stack Developer &amp; Software Developer</text>
+
+    <!-- Animated Terminal Bio Bar -->
+    <rect x="352" y="164" width="796" height="38" rx="10" fill="#141013" stroke="#FDC3A1" stroke-opacity="0.22" />
+    <text x="370" y="187.5" font-family="'Consolas', 'Courier New', monospace" font-size="12.5" fill="#F57799">&gt;_</text>
+    <text x="396" y="187.5" font-family="'Consolas', 'Courier New', monospace" font-size="12.5" fill="#E8DCDF">Building full-stack web apps, visual builders &amp; modern digital products.</text>
+    <rect x="1038" y="172" width="96" height="22" rx="11" fill="#231920" stroke="#F57799" stroke-opacity="0.45" />
+    <circle cx="1054" cy="183" r="3.5" fill="#F57799" class="live-dot" />
+    <text x="1093" y="187" text-anchor="middle" font-family="'Consolas', monospace" font-size="10.5" font-weight="700" fill="#FFF7CD">ACTIVE</text>
+
+    <!-- Skills Pills Row -->
+    <g transform="translate(352, 218)" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="600">
+      <rect x="0" y="0" width="82" height="28" rx="14" fill="#251A21" stroke="#F57799" stroke-opacity="0.4" />
+      <text x="41" y="18" text-anchor="middle" fill="#FFF7CD">React</text>
+
+      <rect x="92" y="0" width="90" height="28" rx="14" fill="#251A21" stroke="#FB9B8F" stroke-opacity="0.4" />
+      <text x="137" y="18" text-anchor="middle" fill="#FDC3A1">Node.js</text>
+
+      <rect x="192" y="0" width="90" height="28" rx="14" fill="#251A21" stroke="#FDC3A1" stroke-opacity="0.4" />
+      <text x="237" y="18" text-anchor="middle" fill="#FB9B8F">Express</text>
+
+      <rect x="292" y="0" width="84" height="28" rx="14" fill="#251A21" stroke="#FFF7CD" stroke-opacity="0.35" />
+      <text x="334" y="18" text-anchor="middle" fill="#FFF7CD">MySQL</text>
+
+      <rect x="386" y="0" width="114" height="28" rx="14" fill="#251A21" stroke="#F57799" stroke-opacity="0.4" />
+      <text x="443" y="18" text-anchor="middle" fill="#E8DCDF">Tailwind CSS</text>
+    </g>
+
+    <!-- Bottom Row: Profile Handle & CTA Button -->
+    <text x="354" y="279" font-family="'Segoe UI', sans-serif" font-size="13" fill="#C9B8BE">GitHub Profile:</text>
+    <text x="468" y="279" font-family="'Consolas', monospace" font-size="13.5" font-weight="700" fill="#FDC3A1">github.com/J-egathis</text>
+
+    <!-- Primary CTA Pill -->
+    <rect x="884" y="254" width="264" height="40" rx="20" fill="url(#btnGrad)" />
+    <text x="1016" y="279" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="700" letter-spacing="0.5" fill="#161616">Visit @J-egathis on GitHub ↗</text>
+  </g>
+
+  <!-- Glowing Outer Frame -->
+  <rect x="2" y="2" width="1196" height="316" rx="24" fill="none" stroke="url(#profBorder)" stroke-width="1.6" />
+</svg>

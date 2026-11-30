@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Celebria Technology Stack">
+  <defs>
+    <linearGradient id="tsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#121013" />
+      <stop offset="100%" stop-color="#1A1418" />
+    </linearGradient>
+    <linearGradient id="colSurface" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#20181E" />
+      <stop offset="100%" stop-color="#161115" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .led-1 { animation: ledPulse 2.4s ease-in-out infinite; }
+    .led-2 { animation: ledPulse 2.4s ease-in-out infinite 0.7s; }
+    .led-3 { animation: ledPulse 2.4s ease-in-out infinite 1.4s; }
+    @keyframes ledPulse {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+  </style>
+
+  <!-- Frame -->
+  <rect x="2" y="2" width="1196" height="276" rx="22" fill="url(#tsBg)" stroke="#F57799" stroke-opacity="0.3" stroke-width="1.4" />
+
+  <!-- Header -->
+  <text x="600" y="38" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700" letter-spacing="3.2" fill="#FDC3A1">TECHNOLOGY STACK</text>
+  <text x="600" y="64" text-anchor="middle" font-family="'Georgia', serif" font-size="23" font-weight="700" fill="#FFF7CD">Modern Full-Stack Engineering Powering Celebria</text>
+
+  <!-- 3 Balanced Columns: x = 32, 420, 808 | width = 360 | height = 172 -->
+  <!-- Column 1: Frontend -->
+  <g transform="translate(32, 84)">
+    <rect x="0" y="0" width="360" height="172" rx="16" fill="url(#colSurface)" stroke="#F57799" stroke-opacity="0.4" />
+    <circle cx="24" cy="28" r="5" fill="#F57799" class="led-1" />
+    <text x="38" y="33" font-family="'Segoe UI', sans-serif" font-size="13.5" font-weight="700" letter-spacing="1.4" fill="#FFF7CD">FRONTEND EXPERIENCE</text>
+    <line x1="20" y1="48" x2="340" y2="48" stroke="#F57799" stroke-opacity="0.2" />
+
+    <g font-family="'Segoe UI', sans-serif" font-size="12" font-weight="600">
+      <rect x="20" y="62" width="98" height="30" rx="15" fill="#291B23" stroke="#F57799" stroke-opacity="0.45" />
+      <text x="69" y="81.5" text-anchor="middle" fill="#FFF7CD">React 19</text>
+
+      <rect x="128" y="62" width="90" height="30" rx="15" fill="#291B23" stroke="#F57799" stroke-opacity="0.45" />
+      <text x="173" y="81.5" text-anchor="middle" fill="#FDC3A1">Vite 8</text>
+
+      <rect x="228" y="62" width="112" height="30" rx="15" fill="#291B23" stroke="#F57799" stroke-opacity="0.45" />
+      <text x="284" y="81.5" text-anchor="middle" fill="#FB9B8F">Tailwind v4</text>
+
+      <rect x="20" y="102" width="136" height="30" rx="15" fill="#291B23" stroke="#FB9B8F" stroke-opacity="0.4" />
+      <text x="88" y="121.5" text-anchor="middle" fill="#E8DCDF">Framer Motion</text>
+
+      <rect x="166" y="102" width="174" height="30" rx="15" fill="#291B23" stroke="#FB9B8F" stroke-opacity="0.4" />
+      <text x="253" y="121.5" text-anchor="middle" fill="#E8DCDF">React Router DOM v7</text>
+
+      <rect x="20" y="138" width="152" height="24" rx="12" fill="#181216" stroke="#FDC3A1" stroke-opacity="0.25" />
+      <text x="96" y="154" text-anchor="middle" font-size="11" fill="#C9B8BE">Lucide React Icons</text>
+
+      <rect x="182" y="138" width="158" height="24" rx="12" fill="#181216" stroke="#FDC3A1" stroke-opacity="0.25" />
+      <text x="261" y="154" text-anchor="middle" font-size="11" fill="#C9B8BE">Styled Components</text>
+    </g>
+  </g>
+
+  <!-- Column 2: Backend & Parsing Engine -->
+  <g transform="translate(420, 84)">
+    <rect x="0" y="0" width="360" height="172" rx="16" fill="url(#colSurface)" stroke="#FB9B8F" stroke-opacity="0.4" />
+    <circle cx="24" cy="28" r="5" fill="#FB9B8F" class="led-2" />
+    <text x="38" y="33" font-family="'Segoe UI', sans-serif" font-size="13.5" font-weight="700" letter-spacing="1.4" fill="#FFF7CD">BACKEND &amp; PARSING ENGINE</text>
+    <line x1="20" y1="48" x2="340" y2="48" stroke="#FB9B8F" stroke-opacity="0.2" />
+
+    <g font-family="'Segoe UI', sans-serif" font-size="12" font-weight="600">
+      <rect x="20" y="62" width="102" height="30" rx="15" fill="#291D21" stroke="#FB9B8F" stroke-opacity="0.45" />
+      <text x="71" y="81.5" text-anchor="middle" fill="#FFF7CD">Node.js</text>
+
+      <rect x="132" y="62" width="102" height="30" rx="15" fill="#291D21" stroke="#FB9B8F" stroke-opacity="0.45" />
+      <text x="183" y="81.5" text-anchor="middle" fill="#FDC3A1">Express 5</text>
+
+      <rect x="244" y="62" width="96" height="30" rx="15" fill="#291D21" stroke="#FB9B8F" stroke-opacity="0.45" />
+      <text x="292" y="81.5" text-anchor="middle" fill="#F57799">Cheerio</text>
+
+      <rect x="20" y="102" width="102" height="30" rx="15" fill="#291D21" stroke="#FDC3A1" stroke-opacity="0.4" />
+      <text x="71" y="121.5" text-anchor="middle" fill="#E8DCDF">Adm-Zip</text>
+
+      <rect x="132" y="102" width="96" height="30" rx="15" fill="#291D21" stroke="#FDC3A1" stroke-opacity="0.4" />
+      <text x="180" y="121.5" text-anchor="middle" fill="#E8DCDF">Multer</text>
+
+      <rect x="238" y="102" width="102" height="30" rx="15" fill="#291D21" stroke="#FDC3A1" stroke-opacity="0.4" />
+      <text x="289" y="121.5" text-anchor="middle" fill="#E8DCDF">JWT Auth</text>
+
+      <rect x="20" y="138" width="150" height="24" rx="12" fill="#181216" stroke="#F57799" stroke-opacity="0.25" />
+      <text x="95" y="154" text-anchor="middle" font-size="11" fill="#C9B8BE">Bcryptjs Hashing</text>
+
+      <rect x="180" y="138" width="160" height="24" rx="12" fill="#181216" stroke="#F57799" stroke-opacity="0.25" />
+      <text x="260" y="154" text-anchor="middle" font-size="11" fill="#C9B8BE">CORS &amp; Dotenv Config</text>
+    </g>
+  </g>
+
+  <!-- Column 3: Database & Storage -->
+  <g transform="translate(808, 84)">
+    <rect x="0" y="0" width="360" height="172" rx="16" fill="url(#colSurface)" stroke="#FDC3A1" stroke-opacity="0.4" />
+    <circle cx="24" cy="28" r="5" fill="#FFF7CD" class="led-3" />
+    <text x="38" y="33" font-family="'Segoe UI', sans-serif" font-size="13.5" font-weight="700" letter-spacing="1.4" fill="#FFF7CD">DATABASE &amp; DELIVERY</text>
+    <line x1="20" y1="48" x2="340" y2="48" stroke="#FDC3A1" stroke-opacity="0.2" />
+
+    <g font-family="'Segoe UI', sans-serif" font-size="12" font-weight="600">
+      <rect x="20" y="62" width="154" height="30" rx="15" fill="#2A201E" stroke="#FFF7CD" stroke-opacity="0.42" />
+      <text x="97" y="81.5" text-anchor="middle" fill="#FFF7CD">MySQL (mysql2)</text>
+
+      <rect x="184" y="62" width="156" height="30" rx="15" fill="#2A201E" stroke="#FFF7CD" stroke-opacity="0.42" />
+      <text x="262" y="81.5" text-anchor="middle" fill="#FDC3A1">JSON Data Store</text>
+
+      <rect x="20" y="102" width="154" height="30" rx="15" fill="#2A201E" stroke="#FDC3A1" stroke-opacity="0.38" />
+      <text x="97" y="121.5" text-anchor="middle" fill="#E8DCDF">RESTful APIs</text>
+
+      <rect x="184" y="102" width="156" height="30" rx="15" fill="#2A201E" stroke="#FDC3A1" stroke-opacity="0.38" />
+      <text x="262" y="121.5" text-anchor="middle" fill="#E8DCDF">Role-Based Access</text>
+
+      <rect x="20" y="138" width="154" height="24" rx="12" fill="#181216" stroke="#FFF7CD" stroke-opacity="0.24" />
+      <text x="97" y="154" text-anchor="middle" font-size="11" fill="#C9B8BE">Static Asset Hosting</text>
+
+      <rect x="184" y="138" width="156" height="24" rx="12" fill="#181216" stroke="#FFF7CD" stroke-opacity="0.24" />
+      <text x="262" y="154" text-anchor="middle" font-size="11" fill="#C9B8BE">Oxlint Code Quality</text>
+    </g>
+  </g>
+</svg>

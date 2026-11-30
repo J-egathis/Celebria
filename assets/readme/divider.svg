@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 36" width="1200" height="36" role="img" aria-label="Section Divider">
+  <defs>
+    <linearGradient id="lineBase" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F57799" stop-opacity="0" />
+      <stop offset="25%" stop-color="#F57799" stop-opacity="0.4" />
+      <stop offset="50%" stop-color="#FFF7CD" stop-opacity="0.85" />
+      <stop offset="75%" stop-color="#FB9B8F" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#FDC3A1" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="comet" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F57799" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FFF7CD" stop-opacity="1" />
+      <stop offset="100%" stop-color="#F57799" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <style>
+    .pulse-diamond { transform-origin: 600px 18px; animation: dPulse 3s ease-in-out infinite; }
+    .slide-comet { animation: cometRun 4.5s ease-in-out infinite; }
+    @keyframes dPulse {
+      0%, 100% { transform: scale(1) rotate(0deg); opacity: 0.9; }
+      50% { transform: scale(1.22) rotate(45deg); opacity: 1; }
+    }
+    @keyframes cometRun {
+      0% { transform: translateX(-220px); opacity: 0; }
+      15% { opacity: 1; }
+      85% { opacity: 1; }
+      100% { transform: translateX(1220px); opacity: 0; }
+    }
+  </style>
+
+  <line x1="40" y1="18" x2="1160" y2="18" stroke="url(#lineBase)" stroke-width="1.5" />
+  <rect x="0" y="16.5" width="180" height="3" rx="1.5" fill="url(#comet)" class="slide-comet" />
+
+  <g class="pulse-diamond">
+    <path d="M600,9 L609,18 L600,27 L591,18 Z" fill="#F57799" stroke="#FFF7CD" stroke-width="1.2" />
+  </g>
+  <circle cx="574" cy="18" r="2.2" fill="#FDC3A1" opacity="0.8" />
+  <circle cx="626" cy="18" r="2.2" fill="#FDC3A1" opacity="0.8" />
+</svg>
